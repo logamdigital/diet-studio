@@ -7,7 +7,7 @@ const phases = [
   {
     number: '01',
     title: 'Insulin & Blood Sugar Control',
-    desc: 'We regulate your insulin resistance and stabilise blood sugar, the primary trigger behind PCOD.',
+    desc: 'We regulate your insulin resistance and stabilise blood sugar, the primary trigger behind PCOS.',
     iconBg: 'bg-brand-purple-light',
     iconText: 'text-brand-purple',
     Icon: Zap,
@@ -23,7 +23,7 @@ const phases = [
   {
     number: '03',
     title: 'Medicine-Free Reversal',
-    desc: 'As your body heals at the root, you gradually come off medications and your PCOD is reversed, not just managed.',
+    desc: 'As your body heals at the root, you gradually come off medications and your PCOS is reversed, not just managed.',
     iconBg: 'bg-brand-purple-light',
     iconText: 'text-brand-purple',
     Icon: ShieldCheck,
@@ -32,7 +32,7 @@ const phases = [
 
 const firstVisit = [
   'BCA (Body Composition Analysis) to understand your exact metabolic state',
-  'Detailed counselling to find the root cause of your PCOD',
+  'Detailed counselling to find the root cause of your PCOS',
   'Root cause assessment: insulin, gut, inflammation, or all three',
   'Personalised diet & lifestyle plan tailored to your body and routine',
 ];
@@ -67,11 +67,11 @@ export default function PCODProgram({ onBookNow }) {
           className="opacity-0 translate-y-6 transition-all duration-700 bg-red-50 border border-red-100 rounded-2xl p-6 mb-12 max-w-3xl mx-auto"
         >
           <p className="text-red-700 font-semibold text-base mb-2">
-            The Hard Truth About Conventional PCOD Treatment
+            The Hard Truth About Conventional PCOS Treatment
           </p>
           <p className="text-red-600 text-sm leading-relaxed">
             Metformin controls blood sugar. Contraceptive pills regulate your cycle artificially. But
-            neither one addresses <strong>why</strong> you have PCOD. Once you stop these medicines,
+            neither one addresses <strong>why</strong> you have PCOS. Once you stop these medicines,
             the symptoms come back because the root cause was never treated. Insulin resistance,
             gut inflammation, and metabolic dysfunction remain untouched.
           </p>
@@ -92,7 +92,7 @@ export default function PCODProgram({ onBookNow }) {
           <div className="bg-brand-purple text-white rounded-2xl px-8 py-5 flex items-center gap-5 shadow-lg">
             <div className="text-6xl font-bold leading-none shrink-0 font-heading">3</div>
             <div>
-              <div className="font-bold text-xl leading-tight">Months to Reverse PCOD</div>
+              <div className="font-bold text-xl leading-tight">Months to Reverse PCOS</div>
               <div className="text-white/70 text-sm mt-1">
                 Structured, phase-by-phase. Results you can measure.
               </div>

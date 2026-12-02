@@ -7,7 +7,7 @@ const credentials = [
   { Icon: BookOpen,  text: 'M. Pharm' },
   { Icon: BookOpen,  text: 'M.Sc. Nutrition and Dietetics' },
   { Icon: Award,     text: 'K11 Certified in Sports Nutrition' },
-  { Icon: Activity,  text: 'Specialised in PCOD / Hormonal & Metabolic Disorders' },
+  { Icon: Activity,  text: 'Specialised in PCOS / Hormonal & Metabolic Disorders' },
   { Icon: Users,     text: '500+ Clients Successfully Treated' },
   { Icon: Star,      text: '5+ Years of Clinical Experience' },
 ];
@@ -52,7 +52,7 @@ export default function PCODExpert() {
           {/* Content side */}
           <div ref={rightRef} className="opacity-0 translate-y-6 transition-all duration-700">
             <span className="inline-block bg-brand-purple-light text-brand-purple rounded-full px-4 py-1 text-sm font-semibold mb-4">
-              Meet Your PCOD Specialist
+              Meet Your PCOS Specialist
             </span>
 
             <p className="text-brand-purple font-semibold text-base mb-1">Dt. Sushant Thakur</p>
@@ -63,7 +63,7 @@ export default function PCODExpert() {
 
             <p className="text-gray-700 leading-relaxed mb-5 font-light">
               Hi! I am Dt. Sushant Thakur, founder of Diet Studio. Over 5+ years I have worked with
-              hundreds of women across India dealing with PCOD, insulin resistance, and hormonal
+              hundreds of women across India dealing with PCOS, insulin resistance, and hormonal
               imbalances. I understand how frustrating it is to follow medical advice and still see no
               change.
             </p>
@@ -88,7 +88,7 @@ export default function PCODExpert() {
 
             {/* Quote */}
             <blockquote className="border-l-4 border-brand-purple pl-5 py-2 text-gray-700 bg-brand-purple-light/40 rounded-r-xl italic font-light">
-              &ldquo;PCOD is not a life sentence. When we fix insulin resistance and gut health at the
+              &ldquo;PCOS is not a life sentence. When we fix insulin resistance and gut health at the
               root, your hormones regulate themselves naturally.&rdquo;
             </blockquote>
           </div>

@@ -6,10 +6,10 @@ import { useForm } from 'react-hook-form';
 import { ArrowLeft, ArrowRight, Check, Loader2, Lock, BookOpen, CalendarDays, UtensilsCrossed, Stethoscope } from 'lucide-react';
 
 const PCOD_INCLUDED = [
-  { Icon: Stethoscope,     text: '1:1 Consultation with Dt. Sushant' },
-  { Icon: BookOpen,        text: 'PCOD Reversal E-Book' },
+  { Icon: Stethoscope,     text: '1:1 Consultation with Dt. Sushant and Team' },
+  { Icon: BookOpen,        text: 'PCOS Reversal E-Book' },
   { Icon: CalendarDays,    text: '7-Day Diet Charts — Veg & Non-Veg' },
-  { Icon: UtensilsCrossed, text: 'Healthy PCOD-Friendly Recipes' },
+  { Icon: UtensilsCrossed, text: 'Healthy PCOS-Friendly Recipes' },
 ];
 
 const WEBHOOK_URL     = process.env.NEXT_PUBLIC_WEBHOOK_URL;

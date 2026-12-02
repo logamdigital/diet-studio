@@ -14,7 +14,7 @@ const painPoints = [
   },
   {
     title: 'Told to "just lose weight" with no real guidance',
-    desc: 'Doctors advise weight loss but give no plan, leaving you to guess with generic diets that don\'t work for PCOD.',
+    desc: 'Doctors advise weight loss but give no plan, leaving you to guess with generic diets that don\'t work for PCOS.',
   },
   {
     title: 'Irregular periods, hair fall, weight gain still present',
@@ -25,7 +25,7 @@ const painPoints = [
     desc: 'You sleep enough, eat reasonably, yet feel exhausted all day. Insulin resistance silently drains your energy.',
   },
   {
-    title: 'No one has explained why you have PCOD',
+    title: 'No one has explained why you have PCOS',
     desc: 'You were diagnosed, given medicines, and sent home. Nobody explained the actual root cause behind your condition.',
   },
 ];
@@ -47,11 +47,11 @@ export default function PCODPainPoints({ onBookNow }) {
             Does This Sound Like You?
           </span>
           <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-4">
-            If You Have PCOD,{' '}
+            If You Have PCOS,{' '}
             <span className="text-brand-purple">Does This Sound Like You?</span>
           </h2>
           <p className="text-lg md:text-xl text-gray-600 leading-relaxed max-w-xl mx-auto font-light">
-            These are the everyday realities most PCOD patients live with, because the real problem
+            These are the everyday realities most PCOS patients live with, because the real problem
             has never been addressed.
           </p>
         </div>
@@ -74,7 +74,7 @@ export default function PCODPainPoints({ onBookNow }) {
           </p>
           <p className="text-white/80 text-base md:text-lg mt-2 font-light">
             It&apos;s that no one has treated the root cause: insulin resistance, gut inflammation,
-            and metabolic dysfunction that drive every PCOD symptom.
+            and metabolic dysfunction that drive every PCOS symptom.
           </p>
           <button
             onClick={onBookNow}

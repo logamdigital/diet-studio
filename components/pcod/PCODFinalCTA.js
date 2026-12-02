@@ -10,10 +10,10 @@ const trustPoints = [
 ];
 
 const included = [
-  { Icon: Stethoscope,      text: '1:1 Consultation with Dt. Sushant' },
-  { Icon: BookOpen,         text: 'PCOD Reversal E-Book' },
+  { Icon: Stethoscope,      text: '1:1 Consultation with Dt. Sushant and Team' },
+  { Icon: BookOpen,         text: 'PCOS Reversal E-Book' },
   { Icon: CalendarDays,     text: '7-Day Diet Charts (Veg & Non-Veg)' },
-  { Icon: UtensilsCrossed,  text: 'Healthy PCOD-Friendly Recipes' },
+  { Icon: UtensilsCrossed,  text: 'Healthy PCOS-Friendly Recipes' },
 ];
 
 export default function PCODFinalCTA({ onBookNow }) {
@@ -38,11 +38,11 @@ export default function PCODFinalCTA({ onBookNow }) {
             </div>
 
             <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6">
-              Start Reversing PCOD Today
+              Start Reversing PCOS Today
             </h2>
 
             <p className="text-white/75 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-10 font-light">
-              Don&apos;t spend another year managing symptoms. Book your PCOD Reversal Consultation
+              Don&apos;t spend another year managing symptoms. Book your PCOS Reversal Consultation
               and get a personalised plan backed by BCA analysis to fix the root cause.
             </p>
 

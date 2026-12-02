@@ -27,7 +27,7 @@ export default function PCODHero({ onBookNow }) {
           className="opacity-0 translate-y-6 transition-all duration-700 inline-block mb-5"
         >
           <span className="bg-brand-purple-light text-brand-purple rounded-full px-5 py-1.5 text-sm font-semibold tracking-wide">
-            3-Month PCOD Reversal Program
+            3-Month PCOS Reversal Program
           </span>
         </div>
 
@@ -37,12 +37,12 @@ export default function PCODHero({ onBookNow }) {
           className="opacity-0 translate-y-6 transition-all duration-700 mb-10"
         >
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-5">
-            Reverse PCOD in 3 Months{' '}
+            Reverse PCOS in 3 Months{' '}
             <span className="text-brand-purple">Without Depending on Medicines Forever</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-600 leading-relaxed max-w-2xl mx-auto mb-8 font-light">
             Metformin and contraceptive pills only manage your symptoms. The moment you stop,
-            your PCOD returns. Watch Dt. Sushant explain the root cause and how the 3-phase
+            your PCOS returns. Watch Dt. Sushant explain the root cause and how the 3-phase
             reversal program fixes it permanently.
           </p>
           <button
@@ -62,7 +62,7 @@ export default function PCODHero({ onBookNow }) {
           <div className="w-full max-w-2xl" style={{ borderRadius: '12px', overflow: 'hidden', boxShadow: '0 4px 24px 0 rgba(0,0,0,0.10)' }}>
             <iframe
               src={`https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}`}
-              title="PCOD Reversal Program"
+              title="PCOS Reversal Program"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
               style={{ width: '100%', aspectRatio: '16/9', border: 0, display: 'block' }}

@@ -8,16 +8,16 @@ const includes = [
     Icon: Stethoscope,
     iconBg: 'bg-brand-teal-light',
     iconText: 'text-brand-teal',
-    title: '1:1 Consultation with Dt. Sushant',
-    desc: 'A personal one-on-one consultation with Dt. Sushant to understand your body, find the root cause of your PCOD, and build a plan made just for you.',
+    title: '1:1 Consultation with Dt. Sushant and Team',
+    desc: 'A personal one-on-one consultation with Dt. Sushant and team to understand your body, find the root cause of your PCOS, and build a plan made just for you.',
     tag: 'Personal Guidance',
   },
   {
     Icon: BookOpen,
     iconBg: 'bg-brand-purple-light',
     iconText: 'text-brand-purple',
-    title: 'PCOD Reversal E-Book',
-    desc: 'A complete guide covering what PCOD really is, why medicines fall short, and the exact lifestyle changes that reverse it at the root. Yours to keep, forever.',
+    title: 'PCOS Reversal E-Book',
+    desc: 'A complete guide covering what PCOS really is, why medicines fall short, and the exact lifestyle changes that reverse it at the root. Yours to keep, forever.',
     tag: 'Digital PDF',
   },
   {
@@ -25,7 +25,7 @@ const includes = [
     iconBg: 'bg-brand-teal-light',
     iconText: 'text-brand-teal',
     title: '7-Day Diet Charts',
-    desc: 'Structured, day-by-day meal plans designed for PCOD reversal — available for both Vegetarian and Non-Vegetarian eaters, so you follow a plan that fits your lifestyle.',
+    desc: 'Structured, day-by-day meal plans designed for PCOS reversal — available for both Vegetarian and Non-Vegetarian eaters, so you follow a plan that fits your lifestyle.',
     tag: 'Veg & Non-Veg',
     badges: [
       { Icon: Leaf, label: 'Vegetarian' },
@@ -37,7 +37,7 @@ const includes = [
     iconBg: 'bg-brand-purple-light',
     iconText: 'text-brand-purple',
     title: 'Healthy Recipes',
-    desc: 'Simple, tasty, PCOD-friendly recipes so you never run out of ideas. Easy-to-cook meals that keep your hormones balanced without feeling like a diet.',
+    desc: 'Simple, tasty, PCOS-friendly recipes so you never run out of ideas. Easy-to-cook meals that keep your hormones balanced without feeling like a diet.',
     tag: 'Easy to cook',
   },
 ];
@@ -61,10 +61,10 @@ export default function PCODIncludes({ onBookNow }) {
           </span>
           <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-4">
             Everything Included in Your{' '}
-            <span className="text-brand-purple">PCOD Program</span>
+            <span className="text-brand-purple">PCOS Program</span>
           </h2>
           <p className="text-gray-600 text-base md:text-lg max-w-2xl mx-auto font-light">
-            When you join, you get a complete toolkit to reverse PCOD — not just a consultation.
+            When you join, you get a complete toolkit to reverse PCOS — not just a consultation.
           </p>
         </div>
 

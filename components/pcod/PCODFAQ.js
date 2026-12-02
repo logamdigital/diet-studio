@@ -6,8 +6,8 @@ import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 const faqs = [
   {
-    q: 'Can PCOD really be fully reversed?',
-    a: 'Yes, for most women with PCOD, full reversal is achievable. PCOD is a metabolic and hormonal condition, not a structural defect. When you address the root causes: insulin resistance, gut inflammation, and chronic metabolic dysfunction, your hormones can regulate themselves naturally. Our 3-month program is specifically designed to achieve this.',
+    q: 'Can PCOS really be fully reversed?',
+    a: 'Yes, for most women with PCOS, full reversal is achievable. PCOS is a metabolic and hormonal condition, not a structural defect. When you address the root causes: insulin resistance, gut inflammation, and chronic metabolic dysfunction, your hormones can regulate themselves naturally. Our 3-month program is specifically designed to achieve this.',
   },
   {
     q: 'How is this different from what my doctor prescribed?',
@@ -19,15 +19,15 @@ const faqs = [
   },
   {
     q: 'What is BCA analysis and why does it matter?',
-    a: 'BCA (Body Composition Analysis) measures your muscle mass, fat percentage, visceral fat, metabolic rate, and body water levels, far beyond what a simple weight scale shows. For PCOD, understanding your exact metabolic state is essential to designing a plan that actually works for your body. It is included free in your first consultation.',
+    a: 'BCA (Body Composition Analysis) measures your muscle mass, fat percentage, visceral fat, metabolic rate, and body water levels, far beyond what a simple weight scale shows. For PCOS, understanding your exact metabolic state is essential to designing a plan that actually works for your body. It is included free in your first consultation.',
   },
   {
     q: 'Is the consultation online or in-clinic?',
     a: 'Both options are available. In-clinic consultations are held in Anand (Gujarat) where you also get BCA analysis done on-site. Online consultations are available across India via WhatsApp or Google Meet video call. The BCA kit can also be arranged at partner clinics for outstation clients and we will guide you through this during booking.',
   },
   {
-    q: 'I have had PCOD for 5+ years. Is it too late?',
-    a: 'It is never too late. Even long-standing PCOD responds well to root-cause treatment because the underlying metabolic dysfunction is still addressable through nutrition and lifestyle changes. Many of our clients with PCOD for 8 to 10 years have seen significant reversal within the 3-month program. The earlier you start, the faster the results, but starting now is always the right time.',
+    q: 'I have had PCOS for 5+ years. Is it too late?',
+    a: 'It is never too late. Even long-standing PCOS responds well to root-cause treatment because the underlying metabolic dysfunction is still addressable through nutrition and lifestyle changes. Many of our clients with PCOS for 8 to 10 years have seen significant reversal within the 3-month program. The earlier you start, the faster the results, but starting now is always the right time.',
   },
 ];
 
@@ -47,11 +47,11 @@ export default function PCODFAQ() {
             Common Questions
           </span>
           <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-4">
-            PCOD Questions,{' '}
+            PCOS Questions,{' '}
             <span className="text-brand-purple">Answered Honestly</span>
           </h2>
           <p className="text-lg md:text-xl text-gray-600 leading-relaxed font-light">
-            Everything you need to know before starting your PCOD reversal journey.
+            Everything you need to know before starting your PCOS reversal journey.
           </p>
         </div>
 
